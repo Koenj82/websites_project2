@@ -18,110 +18,107 @@
             <h1 class="grijzetekst">Contact</h1>
     </Header>
     <main class="container" >
-        <div class="container" >
-            <div class="row gy-3">  <!-- De rij waar menu en inhoud toe behoort --> 
-                <div class="col-12 col-md-auto"> <!-- menu is col-12 op klein zodat het altijd boven de rest komt, vanaf md grootte auto, dus zo breed als nodig maar menu heeft vaste breedte -->
-                    <nav class="vertical-menu shadow">
-                        <a href="beginpagina.html">Beginpagina</a>
-                        <a href="cv.html">CV</a>
-                        <a href="over_mij.html">Over mij</a>
-                        <a href="contact.html" class="active" >Contact</a>
-                    </nav>
-                </div>
-                <div class="col-12 col-md"> <!-- de kolom met de inhoud van de pagina -->
-                    <div class="p-3  bg-light blauwetekst rounded shadow">
-                        <div class="row p-2">
-                            <div class="col-12 col-md-7">
-                                <h4 class="mb-3">U kunt mij bereiken via onderstaand formulier:</h4>
-                                <form action="https://tm-statweb.be/forms.php" method="post">
-                                    <!-- Voornaam -->
-                                    <div class="mb-3">
-                                        <label for="voornaam" class="form-label">Uw voornaam *</label>
-                                        <input
-                                            type="text"
-                                            class="form-control rounded shadow-sm lijstkleur"
-                                            id="voornaam"
-                                            name="voornaam"
-                                            autocomplete="given-name"
-                                            required
-                                        >
-                                    </div>
-                                    <!-- Naam -->
-                                    <div class="mb-3">
-                                        <label for="naam" class="form-label">Uw naam *</label>
-                                        <input
-                                            type="text"
-                                            class="form-control rounded shadow-sm lijstkleur"
-                                            id="naam"
-                                            name="naam"
-                                            autocomplete="family-name"
-                                            required
-                                        >
-                                    </div>
-                                    <!-- E-mailadres -->
-                                    <div class="mb-3">
-                                        <label for="email" class="form-label">Uw e-mailadres *</label>
-                                        <input
-                                            type="email"
-                                            class="form-control rounded shadow-sm lijstkleur"
-                                            id="email"
-                                            name="email"
-                                            autocomplete="email"
-                                            required
-                                        >
-                                    </div>
-                                    <!-- Selectielijst -->
-                                    <div class="mb-3">
-                                        <label for="skill" class="form-label">Interesse in skills</label>
-                                        <select
-                                            class="form-select rounded shadow-sm lijstkleur"
-                                            id="skill"
-                                            name="skill"
-                                        >
-                                            <option value="">Maak een keuze</option>
-                                            <option value="html-css">HTML en CSS</option>
-                                            <option value="bootstrap">Bootstrap</option>
-                                            <option value="C#">C#</option>
-                                            <option value="andere">Andere</option>
-                                        </select>
-                                    </div>
-                                    <!-- Vraag -->
-                                    <div class="mb-3">
-                                        <label for="vraag" class="form-label">Uw vraag</label>
-                                        <textarea
-                                            class="form-control rounded shadow-sm lijstkleur"
-                                            id="vraag"
-                                            name="vraag"
-                                            rows="5"
-                                        ></textarea>
-                                    </div>
-                                    <p class="small">* Verplicht veld</p>
-                                    <button type="submit" class="btn btn-primary mb-4">
-                                        Versturen
-                                    </button>
-                                </form>
-                                <h4 class="mb-3">Of contacteer mij via LinkedIn:</h4>
-                                <ul class="list-group list-group-flush shadow-sm rounded lijstkleur mb-4">
-                                    <li class="list-group-item lijstkleur">
-                                        <a href="https://www.linkedin.com/in/koen-janssens-33bb2b109/">Koen Janssens</a>
-                                        &nbsp;&nbsp;
-                                        <a href="https://www.linkedin.com/in/koen-janssens-33bb2b109/" target="_blank">
-                                            <img src="afbeeldingen/linkedin.svg"/>
-                                        </a>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="col-12 col-md-5">
-                                <div>
-                                    <img src="afbeeldingen/ibm5150.jpg" alt="IBM5150" class="rounded shadow img-fluid w-100">
+        <div class="row gy-3">  <!-- De rij waar menu en inhoud toe behoort --> 
+            <div class="col-12 col-md-auto"> <!-- menu is col-12 op klein zodat het altijd boven de rest komt, vanaf md grootte auto, dus zo breed als nodig maar menu heeft vaste breedte -->
+                <nav class="vertical-menu shadow">
+                    <a href="beginpagina.html">Beginpagina</a>
+                    <a href="cv.html">CV</a>
+                    <a href="over_mij.html">Over mij</a>
+                    <a href="contact.html" class="active" >Contact</a>
+                </nav>
+            </div>
+            <div class="col-12 col-md"> <!-- de kolom met de inhoud van de pagina -->
+                <div class="p-3  bg-light blauwetekst rounded shadow">
+                    <div class="row p-2">
+                        <div class="col-12 col-md-7">
+                            <h4 class="mb-3">U kunt mij bereiken via onderstaand formulier:</h4>
+                            <form action="https://tm-statweb.be/forms.php" method="post">
+                                <!-- Voornaam -->
+                                <div class="mb-3">
+                                    <label for="voornaam" class="form-label">Uw voornaam *</label>
+                                    <input
+                                        type="text"
+                                        class="form-control rounded shadow-sm lijstkleur"
+                                        id="voornaam"
+                                        name="voornaam"
+                                        autocomplete="given-name"
+                                        required
+                                    >
                                 </div>
+                                <!-- Naam -->
+                                <div class="mb-3">
+                                    <label for="naam" class="form-label">Uw naam *</label>
+                                    <input
+                                        type="text"
+                                        class="form-control rounded shadow-sm lijstkleur"
+                                        id="naam"
+                                        name="naam"
+                                        autocomplete="family-name"
+                                        required
+                                    >
+                                </div>
+                                <!-- E-mailadres -->
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Uw e-mailadres *</label>
+                                    <input
+                                        type="email"
+                                        class="form-control rounded shadow-sm lijstkleur"
+                                        id="email"
+                                        name="email"
+                                        autocomplete="email"
+                                        required
+                                    >
+                                </div>
+                                <!-- Selectielijst -->
+                                <div class="mb-3">
+                                    <label for="skill" class="form-label">Interesse in skills</label>
+                                    <select
+                                        class="form-select rounded shadow-sm lijstkleur"
+                                        id="skill"
+                                        name="skill"
+                                    >
+                                        <option value="">Maak een keuze</option>
+                                        <option value="html-css">HTML en CSS</option>
+                                        <option value="bootstrap">Bootstrap</option>
+                                        <option value="C#">C#</option>
+                                        <option value="andere">Andere</option>
+                                    </select>
+                                </div>
+                                <!-- Vraag -->
+                                <div class="mb-3">
+                                    <label for="vraag" class="form-label">Uw vraag</label>
+                                    <textarea
+                                        class="form-control rounded shadow-sm lijstkleur"
+                                        id="vraag"
+                                        name="vraag"
+                                        rows="5"
+                                    ></textarea>
+                                </div>
+                                <p class="small">* Verplicht veld</p>
+                                <button type="submit" class="btn btn-primary mb-4">
+                                    Versturen
+                                </button>
+                            </form>
+                            <h4 class="mb-3">Of contacteer mij via LinkedIn:</h4>
+                            <ul class="list-group list-group-flush shadow-sm rounded lijstkleur mb-4">
+                                <li class="list-group-item lijstkleur">
+                                    <a href="https://www.linkedin.com/in/koen-janssens-33bb2b109/">Koen Janssens</a>
+                                    &nbsp;&nbsp;
+                                    <a href="https://www.linkedin.com/in/koen-janssens-33bb2b109/" target="_blank">
+                                        <img src="afbeeldingen/linkedin.svg"/>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-12 col-md-5">
+                            <div>
+                                <img src="afbeeldingen/ibm5150.jpg" alt="IBM5150" class="rounded shadow img-fluid w-100">
                             </div>
-                        </div>       
-                    </div>
+                        </div>
+                    </div>       
                 </div>
-            </div>           
-
-       </div>
+            </div>
+        </div>           
     </main>
     <footer>
         <div class="container">
